@@ -700,7 +700,7 @@ int main() {
 				//make book to flatten out of
 				int spread = spreadFor( vol );
 				int bestBid = price - ( spread / 2 );
-				int bestAsk = price + ( price - price / 2 );
+				int bestAsk = price + ( spread - spread / 2 );
 				//FLATTEN OUT LONGS
 				while ( position > 0 ) {
 					applyFill( false, bestBid, position, avgEntry, realizedGross, commissionPaid, lastFill );
@@ -942,12 +942,11 @@ int main() {
 
 
 
-
+	}
 	//---5 MILLISECOND BUFFER TO PROTECT CPU---
 	pauseMilliseconds( 5 );
 
 	//while running final bracket
-	}
 	}
 
 
