@@ -942,10 +942,10 @@ int main() {
 
 
 
-	}
+	
 	//---5 MILLISECOND BUFFER TO PROTECT CPU---
 	pauseMilliseconds( 5 );
-
+	}
 	//while running final bracket
 	}
 
